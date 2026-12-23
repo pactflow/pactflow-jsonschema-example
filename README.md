@@ -9,8 +9,8 @@ It's based on the CI/CD workshop from https://docs.pactflow.io/docs/workshops/ci
 Want to run it yourself? Create a [free PactFlow trial account](https://pactflow.io/try-for-free/), then create a read/write API token in your workspace settings and export it together with your workspace URL before running the commands below:
 
 ```
-export PACT_BROKER_BASE_URL=https://<your-account>.pactflow.io
-export PACT_BROKER_TOKEN=<your-read-write-api-token>
+export PACT_BROKER_BASE_URL="https://<your-account>.pactflow.io"
+export PACT_BROKER_TOKEN="<your-read-write-api-token>"
 ```
 
 ## Prerequisites
